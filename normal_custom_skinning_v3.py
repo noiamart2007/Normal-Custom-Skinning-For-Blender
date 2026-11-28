@@ -1,7 +1,7 @@
 bl_info = {
     "name": "Normal Custom Skinning v3",
     "description": "Zero-_target real-time custom normal skinning for Blender 5.3+ (Bone Info RELATIVE + Get Attribute Names + Repeat Zone + 8-bit/32-bit normals)",
-    "author": "UserPRO",
+    "author": "noiamart2007",
     "version": (3, 1, 0),
     "blender": (5, 3, 0),
     "location": "View3D > Sidebar > Normal Custom",
